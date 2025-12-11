@@ -1,0 +1,17 @@
+# Example configuration file for Infrastructure Documentation Generator
+# Copy this to repos.yaml and customize for your environment
+#
+# Usage: python infra_doc.py --config repos.yaml --output docs/
+
+repositories:
+  # Absolute paths
+  - /path/to/terraform-aws-infrastructure
+  - /path/to/ansible-configuration
+  - /path/to/kubernetes-deployment
+
+  # Home directory paths (~ will be expanded)
+  - ~/projects/infrastructure
+  - ~/work/devops-repo
+
+  # Relative paths (relative to where you run the script)
+  - ./local-infra-repo
